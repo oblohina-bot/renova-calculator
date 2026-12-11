@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090719"/><stop offset=".53" stop-color="#25143f"/><stop offset="1" stop-color="#080b20"/></linearGradient>
+<radialGradient id="orb"><stop stop-color="#CE79FF" stop-opacity=".42"/><stop offset="1" stop-color="#CE79FF" stop-opacity="0"/></radialGradient>
+<linearGradient id="border" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A66CE7"/><stop offset="1" stop-color="#4447B5"/></linearGradient></defs>
+<rect width="1600" height="600" fill="url(#bg)"/><circle cx="1250" cy="310" r="390" fill="url(#orb)"/><circle cx="190" cy="570" r="190" fill="url(#orb)" opacity=".46"/>
+<g stroke="#B485ED" stroke-opacity=".14" fill="none"><path d="M0 100H1600 M0 200H1600 M0 300H1600 M0 400H1600 M0 500H1600"/><path d="M200 0V600 M400 0V600 M600 0V600 M800 0V600 M1000 0V600 M1200 0V600 M1400 0V600"/></g>
+<path d="M0 505C350 370 580 590 830 440S1240 510 1600 380" stroke="#AF7BFF" stroke-width="3" stroke-opacity=".36" fill="none"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="130" y="166" fill="#BFA8EA" font-size="25" letter-spacing="5" font-weight="700">AI AUTOMATION CASE STUDY</text>
+<text x="122" y="273" fill="white" font-size="78" font-weight="800">VIKTORIIA AI HUB</text>
+<text x="128" y="343" fill="#F0DFF8" font-size="33">Інтерактивне портфоліо в Telegram</text>
+<text x="128" y="413" fill="#B7ADD6" font-size="22">ManyChat  ·  Telegram  ·  Interactive Flows</text>
+<rect x="127" y="459" rx="24" width="396" height="52" fill="#50316F" stroke="#9877C7"/>
+<text x="158" y="494" fill="#F5EAFE" font-size="22">BILINGUAL PORTFOLIO EXPERIENCE</text>
+</g>
+<g transform="translate(908 112)">
+<rect width="520" height="366" rx="28" fill="#17172f" stroke="url(#border)" stroke-width="3"/>
+<rect x="20" y="17" width="480" height="54" rx="14" fill="#29204B"/>
+<circle cx="49" cy="44" r="12" fill="#CE79FF"/>
+<text x="76" y="52" font-family="Arial" font-size="22" font-weight="700" fill="#EEE3FA">Portfolio navigation</text>
+<rect x="28" y="94" width="464" height="60" rx="14" fill="#25284E" stroke="#5C4A98"/><circle cx="60" cy="124" r="16" fill="#CE79FF" opacity=".66"/><text x="90" y="131" fill="#EEE7FA" font-family="Arial" font-size="22">UA / EN project gallery</text>
+<rect x="28" y="174" width="464" height="60" rx="14" fill="#2B234A" stroke="#5C4A98"/><circle cx="60" cy="204" r="16" fill="#CE79FF" opacity=".66"/><text x="90" y="211" fill="#EEE7FA" font-family="Arial" font-size="22">Automation Lab &amp; Solution Finder</text>
+<rect x="28" y="254" width="464" height="60" rx="14" fill="#25284E" stroke="#5C4A98"/><circle cx="60" cy="284" r="16" fill="#CE79FF" opacity=".66"/><text x="90" y="291" fill="#EEE7FA" font-family="Arial" font-size="22">Project inquiry / Collaboration</text>
+</g></svg>
